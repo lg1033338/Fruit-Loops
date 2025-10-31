@@ -1,0 +1,9 @@
+// Create a List of strings and add at least 5 fruits
+// Display the original list using a foreach loop
+// Add at least 2 more fruits using .Add()
+// Remove one fruit using .Remove()
+// Use .Contains() to check if a fruit exists in the list
+// Use .IndexOf() to find the position of a fruit
+// Use .Sort() to alphabetically order the list
+// Use .Reverse() to reverse the list
+// Display how many fruits are in the list using .Count
